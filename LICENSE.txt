@@ -1,0 +1,11 @@
+Permissive Attribution License
+
+Copyright (c) 2026 Anycast64
+
+Permission is hereby granted to anyone to use, copy, modify, distribute, and sell this software, for any purpose, including commercial use.
+
+The only requirement is that any use, copy, modification, or redistribution of this software or substantial portions of it must retain attribution to the original author and include a link to the original source, where available.
+
+Modified versions must be identified as modified.
+
+This software is provided "AS IS", without warranty of any kind.
