@@ -1,11 +1,12 @@
-Permissive Attribution License
+Anycast64.github.io Repository License
 
 Copyright (c) 2026 Anycast64
 
-Permission is hereby granted to anyone to use, copy, modify, distribute, and sell this software, for any purpose, including commercial use.
+Permission is granted to use, copy, modify, and redistribute the contents of this repository, subject to the following conditions:
 
-The only requirement is that any use, copy, modification, or redistribution of this software or substantial portions of it must retain attribution to the original author and include a link to the original source, where available.
+Attribution: Original copyright notices and applicable license notices must be retained when redistributing repository contents.
+Modifications: Modifying, improving, and redistributing repository contents is permitted, provided proper attribution is maintained and the terms of this license are followed.
+Non-Commercial Use: The repository and its contents, including modified or derivative versions, may not be sold, licensed for compensation, or otherwise commercially exploited. This includes monetary and non-monetary compensation, such as real-world currency, in-game currency, virtual items, and services.
+Contributions and Ownership: Contributions, suggestions, and modifications do not grant ownership of the original project or its contents. Contributors retain ownership of their independently created contributions, but may not use those contributions or their involvement in the project as grounds to claim ownership of, or commercially exploit, the original project or derivative works.
 
-Modified versions must be identified as modified.
-
-This software is provided "AS IS", without warranty of any kind.
+THE REPOSITORY IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OR DISTRIBUTION OF THE REPOSITORY.

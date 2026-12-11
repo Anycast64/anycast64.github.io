@@ -1,0 +1,15 @@
+The Anycast64 Krunker CSS License
+
+Copyright (c) 2026 Anycast64
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this CSS theme and associated files (the "Software"), to use, copy, modify, and redistribute the Software, subject to the following conditions:
+
+Non-Commercial Use: The Software, in its original or modified form, may not be sold, licensed, sublicensed, or otherwise distributed in exchange for monetary or non-monetary compensation. This includes real-world currency, in-game currency, virtual items, services, or any other form of payment or benefit.
+
+Redistribution: Redistribution of the Software, including modified or derivative versions, is permitted only for non-commercial purposes.
+
+Attribution: All redistributed copies or substantial portions of the Software must retain this copyright notice and license.
+
+No Circumvention: Modifying, renaming, or incorporating the Software into other projects does not exempt it from the restrictions of this license. Creating or distributing a more popular or substantially modified derivative work is permitted, provided no compensation is received in exchange for it.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OR DISTRIBUTION OF THE SOFTWARE.
